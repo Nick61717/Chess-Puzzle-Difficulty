@@ -14,3 +14,11 @@ What makes a chess puzzle hard? This project analyzes 50,000 puzzles from the Li
 - Solution length is the strongest single factor, explaining about 29.4% of rating variance on its own
 - Theme-level mean solution length correlates with mean rating at r = 0.82
 - Checkmate themes rate lower than other themes of the same length
+
+## Run it
+Open the notebook in Colab, or install the dependencies locally:
+
+    pip install -r requirements.txt
+
+## Authors
+Alex Cho, Jackman Chu, Nick Owens
