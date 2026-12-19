@@ -1,0 +1,9 @@
+datasets
+python-chess
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+statsmodels
+scikit-learn
