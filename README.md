@@ -1,5 +1,3 @@
-# Chess-Puzzle-Difficulty
-
 # Chess Puzzle Difficulty
 
 What makes a chess puzzle hard? This project analyzes 50,000 puzzles from the Lichess puzzle database to find which features drive puzzle rating.
